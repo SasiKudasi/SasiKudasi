@@ -1,25 +1,50 @@
-## Hi, my name is Alexander
+# Hi, I'm Alexander 👋
 
+I'm a **.NET Backend Developer** with commercial experience in building backend services, distributed systems, and data-intensive applications.
 
-**I'm a beginner web developer specializing in C# and ASP.NET. I am currently studying at School 21, where I am developing my software development and problem solving skills. In addition, I am studying at the Moscow Technical University of Communications and taking OTUS programming courses to deepen my knowledge and experience in this field.**
+My primary focus is backend development, software architecture, database design, and asynchronous data processing. I enjoy solving complex engineering problems, designing maintainable systems, and improving application performance and reliability.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SasiKudasi&layout=compact)
+## 🚀 What I Do
 
-## My Learning Journey
-- 📚 I’m currently learning programming in School 21
-- 🎓 **Moscow Technical University of Communications**: I am currently a 4th year student majoring in Information Systems and Technologies, which complements my technical knowledge with a solid academic base.
-- 📚 **Courses**: I'm taking online courses to further my understanding of web development, algorithms, and data structures.
+- Develop backend services and REST APIs using C# and ASP.NET Core.
+- Design and implement microservices and event-driven systems.
+- Work with relational and analytical databases, including PostgreSQL and ClickHouse.
+- Implement asynchronous message processing and background workers.
+- Optimize database queries, application performance, and resource consumption.
+- Configure containerized environments, CI/CD pipelines, and application observability.
 
-## My Goals
-- 🌱 I’m eager to apply what I’m learning to real-world projects and continue growing as a web developer.
-- 💻 I’m passionate about building efficient, scalable, and user-friendly web applications using modern technologies.
-- 🔭 I’m looking forward to contributing to open-source projects and collaborating with the developer community.
+## 🛠️ Tech Stack
 
-## Skills
-- **Languages**: C#, C, SQL
-- **Frameworks**: ASP.NET Core, EntityFramework Core
-- **Tools**: Git, Visual Studio, PostreSQL
+| Category | Technologies |
+|---|---|
+| Languages | C#, SQL, C, C++, TypeScript |
+| Backend | .NET 10, ASP.NET Core, EF Core, Web API, Minimal APIs |
+| Databases | PostgreSQL, ClickHouse, Redis |
+| Messaging | RabbitMQ |
+| Architecture | Clean Architecture, DDD, CQRS, Microservices, Event-Driven Architecture |
+| Infrastructure | Docker, Docker Compose, Nginx, Linux, YARP |
+| CI/CD | GitLab CI/CD, Git, Nexus |
+| Observability | OpenTelemetry |
+| Testing | xUnit |
+| Frontend | Angular, React, Next.js, Tailwind CSS |
 
+## 🎯 Areas of Interest
+
+- Software Architecture & System Design
+- Distributed Systems
+- High-Performance Backend Development
+- Database Internals & Query Optimization
+- Event-Driven Architecture
+- Scalability & Reliability
+- Infrastructure & Automation
+
+## 🎓 Education
+
+- **Moscow Technical University of Communications and Informatics (MTUCI)** — Bachelor's degree in Information Systems and Technologies
+- **School 21** — Software Engineering
+- **OTUS** — C# Development
+
+*Always learning, building, and improving.*
 ## How to Reach Me
 - 📫 sasha.mittal@yandex.ru (mail)
 - 📱 [Telegram](https://t.me/Sasai_kudasi)
